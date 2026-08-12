@@ -1,5 +1,5 @@
 %global tl_name latex-bin-dev
-%global tl_revision 77830
+%global tl_revision 79943
 %global tl_bin_links dvilualatex-dev:luatex latex-dev:pdftex lualatex-dev:luahbtex pdflatex-dev:pdftex
 
 Name:		texlive-%{tl_name}
@@ -19,7 +19,6 @@ Requires:	texlive(dehyph)
 Requires:	texlive(hyph-utf8)
 Requires:	texlive(hyphen-base)
 Requires:	texlive(knuth-lib)
-Requires:	texlive(l3backend-dev)
 Requires:	texlive(l3kernel-dev)
 Requires:	texlive(latex-base-dev)
 Requires:	texlive(latex-bin-dev.bin)
@@ -34,8 +33,8 @@ Requires:	texlive(luatex)
 Requires:	texlive(pdftex)
 Requires:	texlive(tex-ini-files)
 Requires:	texlive(unicode-data)
-Provides:	texlive(%{tl_name}) = %{tl_revision}
-Provides:	texlive(%{tl_name}.bin) = %{tl_revision}
+Provides:	texlive(%{tl_name}) = %{version}
+Provides:	texlive(%{tl_name}.bin) = %{version}
 Provides:	texlive-%{tl_name}.bin = %{EVRD}
 
 %description
